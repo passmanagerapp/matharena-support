@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math Arena — Privacy Policy</title>
+<meta name="description" content="Privacy policy of Math Arena: Math Games on Android and iPhone.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#f5f3ff; --surface:#ffffff; --border:#ddd6fe; --text:#1e1b3a; --muted:#56507a; --accent:#5b45d6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14112a; --surface:#1e1a3b; --border:#352f63; --text:#eeeaff; --muted:#b9b2e0; --accent:#b4a6ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:48px 16px 72px; background:var(--bg); color:var(--text);
+         font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:680px; margin:0 auto; }
+  header { display:flex; gap:16px; align-items:center; margin-bottom:32px; }
+  header img { width:64px; height:64px; border-radius:15px; }
+  h1 { font-size:28px; margin:0 0 4px; letter-spacing:-0.02em; }
+  .tagline { color:var(--muted); margin:0; }
+  h2 { font-size:19px; margin:34px 0 10px; }
+  h3 { font-size:16px; margin:22px 0 6px; }
+  p, ul { margin:0 0 12px; }
+  ul { padding-left:22px; } li { margin-bottom:6px; }
+  a { color:var(--accent); }
+  code { font-size:0.9em; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin:0 0 14px; }
+  .lang-switch { display:flex; gap:8px; margin-bottom:28px; }
+  .lang-switch button { font:inherit; padding:7px 15px; border-radius:999px; border:1px solid var(--border);
+                        background:var(--surface); color:var(--muted); cursor:pointer; }
+  .lang-switch button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); font-weight:600; }
+  [hidden] { display:none !important; }
+  footer { margin-top:48px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <div><h1>Math Arena</h1><p class="tagline">Privacy policy · Gizlilik politikası</p></div>
+  </header>
+  <div class="lang-switch">
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="tr" aria-pressed="false">Türkçe</button>
+  </div>
+  <section data-lang-section="en">
+<p><em>Last updated: 11 December 2026</em></p>
+<p>Math Arena: Math Games ("Math Arena", the "app") is a math practice game made by an independent developer, Abdulsamet Kılınçarslan ("we"). This policy explains what the app does with data on Android and iPhone/iPad. Questions and requests: <a href="mailto:a.kilincarslan97@gmail.com">a.kilincarslan97@gmail.com</a>.</p>
+<h2>In short</h2>
+<ul><li>No accounts, no ads, no in-app purchases, no chat, no analytics and no tracking.</li><li>Your practice progress stays on your device.</li><li>Only when you use the <strong>online duel</strong> or open the <strong>leaderboard</strong> does the app talk to our game server. For duels it sends your player name (made by the app from a fixed word list, such as "Swift Owl 27") and the symbol avatar you choose, your level, a random player ID and your answers. The server keeps your player name, avatar, player ID and the result of each duel (win, draw or loss, level and time) so that the leaderboard works.</li></ul>
+<h2>Data that stays on your device</h2>
+<p>The app keeps these on your device only (Unity <code>PlayerPrefs</code>):</p>
+<ul><li>your level (Minik, Kaşif or Usta), the language and the sound setting;</li><li>best scores, records, stars on the map, times tables and monsters;</li><li>the player name the app gave you and the avatar you chose for duels, and a random player ID the app creates the first time you play a duel or open the leaderboard.</li></ul>
+<p>We never receive this data unless you use the duel or the leaderboard as described below. Deleting the app removes it.</p>
+<h2>Online duel and leaderboard</h2>
+<p>The duel and the leaderboard use our own game server, hosted by Fly.io in Frankfurt, Germany. All traffic is encrypted (HTTPS / secure WebSocket).</p>
+<p>When you start a duel, the app sends:</p>
+<ul><li>your <strong>player name</strong> and the <strong>symbol avatar</strong> you picked (π, Σ, ∞ …). The app makes the name from a fixed list of words and a number (for example "Swift Owl 27"); you can get a new one, but you cannot type your own, so it never contains your real name. Your opponent sees both, and they can appear on the public leaderboard;</li><li>your <strong>level</strong>, so you are matched with a player of the same level;</li><li>a <strong>random player ID</strong> made by the app (not linked to your device, phone number, email or any other account);</li><li>your <strong>answers</strong> during the match. The server uses them to check whether they are right and to keep the score; it does not store them.</li></ul>
+<p>After each duel the server stores the player ID, player name, avatar, level, whether you won, drew or lost, and the time of the match. It uses these only to build the weekly and all-time leaderboards (the top 20 per level), which show player names, avatars, wins and the number of matches. When you open the leaderboard, the app sends your level and player ID so that it can show your own rank.</p>
+<p>Our hosting provider Fly.io receives your IP address in order to deliver the connection. Our server does not store IP addresses, and we do not use them to locate or identify you.</p>
+<p>Because names come only from the app's word list, no player can show other players any text they wrote.</p>
+<h2>What we do not do</h2>
+<ul><li>No advertising, advertising IDs, analytics, crash-reporting or tracking SDKs.</li><li>No sale of data, no sharing with data brokers, no profiling.</li><li>The app does not use the camera, microphone, location, contacts or photos.</li></ul>
+<h2>How long we keep data and how to delete it</h2>
+<ul><li>On your device: until you delete the app.</li><li>On the server: duel results and the latest player name and avatar are kept for the leaderboards until you ask us to delete them. Answers are never stored.</li><li>To delete your duel data, email <a href="mailto:a.kilincarslan97@gmail.com">a.kilincarslan97@gmail.com</a> with your player name and level (and roughly when you last played). We delete the matching player record and results within 30 days. Reinstalling the app gives you a new player ID but does not delete old results.</li></ul>
+<h2>Young players</h2>
+<p>Math Arena is a general-audience game. Its practice modes work fully offline and send nothing. The online duel uses a player name made by the app and a symbol avatar; players cannot type names, messages or any other text. If you are a parent and want your child's duel results deleted, contact us and we will delete them.</p>
+<h2>Your rights</h2>
+<p>Depending on where you live (for example under the GDPR or KVKK), you may have the right to access, correct or delete your data and to object to its processing. Email us; we answer within 30 days. We process duel data because it is needed to provide the duel and the leaderboard you choose to use. You can also complain to your local data protection authority.</p>
+<h2>Changes</h2>
+<p>We will update this page if the app's data practices change, and change the date at the top.</p>
+<h2>Contact</h2>
+<p>Abdulsamet Kılınçarslan — <a href="mailto:a.kilincarslan97@gmail.com">a.kilincarslan97@gmail.com</a></p>
+  </section>
+  <section data-lang-section="tr" hidden>
+<p><em>Son güncelleme: 11 Aralık 2026</em></p>
+<p>Math Arena: Math Games ("Math Arena", "uygulama"), bağımsız geliştirici Abdulsamet Kılınçarslan ("biz") tarafından yapılmış bir matematik pratiği oyunudur. Bu politika, uygulamanın Android ve iPhone/iPad'de verilerle ne yaptığını açıklar. Sorular ve talepler: <a href="mailto:a.kilincarslan97@gmail.com">a.kilincarslan97@gmail.com</a>.</p>
+<h2>Kısaca</h2>
+<ul><li>Hesap, reklam, uygulama içi satın alma, sohbet, analiz ve takip yok.</li><li>Antrenman ilerlemen cihazında kalır.</li><li>Uygulama yalnızca <strong>online düello</strong> oynadığında ya da <strong>puan durumunu</strong> açtığında oyun sunucumuzla konuşur. Düello için uygulamanın sabit bir kelime listesinden verdiği oyuncu adını (örneğin "Hızlı Baykuş 27") ve seçtiğin sembol avatarını, seviyeni, rastgele bir oyuncu kimliğini ve cevaplarını gönderir. Sunucu, puan durumu çalışsın diye oyuncu adını, avatarını, oyuncu kimliğini ve her düellonun sonucunu (galibiyet, beraberlik ya da yenilgi, seviye ve zaman) saklar.</li></ul>
+<h2>Cihazında kalan veriler</h2>
+<p>Uygulama şunları yalnızca cihazında saklar (Unity <code>PlayerPrefs</code>):</p>
+<ul><li>seviyen (Minik, Kaşif ya da Usta), dil ve ses ayarı;</li><li>en iyi puanlar, rekorlar, haritadaki, çarpım tablolarındaki ve canavarlardaki yıldızlar;</li><li>düello için uygulamanın verdiği oyuncu adı ve seçtiğin avatar, ve ilk düelloda ya da puan durumunu ilk açtığında uygulamanın oluşturduğu rastgele oyuncu kimliği.</li></ul>
+<p>Aşağıda anlatılan düello ve puan durumu dışında bu verileri hiç almayız. Uygulamayı silmek hepsini siler.</p>
+<h2>Online düello ve puan durumu</h2>
+<p>Düello ve puan durumu, Fly.io'nun Frankfurt'taki (Almanya) sunucularında çalışan kendi oyun sunucumuzu kullanır. Tüm trafik şifrelidir (HTTPS / güvenli WebSocket).</p>
+<p>Bir düello başlattığında uygulama şunları gönderir:</p>
+<ul><li><strong>oyuncu adın</strong> ve seçtiğin <strong>sembol avatarı</strong> (π, Σ, ∞ …). Uygulama adı sabit bir kelime listesinden ve bir sayıdan oluşturur (örneğin "Hızlı Baykuş 27"); yenisini alabilirsin ama kendin yazamazsın, bu yüzden gerçek adını içermez. Rakibin ikisini de görür ve herkese açık puan durumunda görünebilirler;</li><li>aynı seviyede bir oyuncuyla eşleşmen için <strong>seviyen</strong>;</li><li>uygulamanın oluşturduğu <strong>rastgele bir oyuncu kimliği</strong> (cihazına, telefon numarana, e-postana ya da başka bir hesaba bağlı değildir);</li><li>maç sırasındaki <strong>cevapların</strong>. Sunucu bunları doğru mu diye bakmak ve skoru tutmak için kullanır; saklamaz.</li></ul>
+<p>Her düellodan sonra sunucu oyuncu kimliğini, oyuncu adı, avatarı, seviyeyi, kazanıp kazanmadığını ya da berabere kaldığını ve maçın zamanını saklar. Bunları yalnızca haftalık ve tüm zamanlar puan durumunu (seviye başına ilk 20) oluşturmak için kullanır; puan durumu oyuncu adlarını, avatarları, galibiyetleri ve maç sayısını gösterir. Puan durumunu açtığında uygulama, kendi sıranı gösterebilmek için seviyeni ve oyuncu kimliğini gönderir.</p>
+<p>Barındırma sağlayıcımız Fly.io, bağlantıyı iletebilmek için IP adresini alır. Sunucumuz IP adreslerini saklamaz; onları seni bulmak ya da tanımak için kullanmayız.</p>
+<p>Adlar yalnızca uygulamanın kelime listesinden geldiği için hiçbir oyuncu diğerlerine kendi yazdığı bir metni gösteremez.</p>
+<h2>Yapmadıklarımız</h2>
+<ul><li>Reklam, reklam kimliği, analiz, çökme raporu ya da takip SDK'sı yok.</li><li>Veri satışı, veri simsarlarıyla paylaşım ya da profil çıkarma yok.</li><li>Uygulama kamera, mikrofon, konum, rehber ya da fotoğrafları kullanmaz.</li></ul>
+<h2>Verileri ne kadar saklıyoruz, nasıl silinir</h2>
+<ul><li>Cihazında: uygulamayı silene kadar.</li><li>Sunucuda: düello sonuçları ile son oyuncu adı ve avatar, sen silmemizi isteyene kadar puan durumu için saklanır. Cevaplar hiç saklanmaz.</li><li>Düello verilerini sildirmek için oyuncu adını ve seviyeni (ve aşağı yukarı en son ne zaman oynadığını) <a href="mailto:a.kilincarslan97@gmail.com">a.kilincarslan97@gmail.com</a> adresine yaz. Eşleşen oyuncu kaydını ve sonuçlarını 30 gün içinde sileriz. Uygulamayı yeniden yüklemek sana yeni bir oyuncu kimliği verir ama eski sonuçları silmez.</li></ul>
+<h2>Genç oyuncular</h2>
+<p>Math Arena genel kitleye yönelik bir oyundur. Antrenman modları tamamen internetsiz çalışır ve hiçbir şey göndermez. Online düello uygulamanın verdiği bir oyuncu adını ve bir sembol avatarı kullanır; oyuncular ad, mesaj ya da başka bir metin yazamaz. Bir ebeveyn olarak çocuğunun düello sonuçlarının silinmesini istiyorsan bize yaz, sileriz.</p>
+<h2>Hakların</h2>
+<p>Yaşadığın yere göre (örneğin KVKK ya da GDPR kapsamında) verilerine erişme, onları düzeltme ya da sildirme ve işlenmesine itiraz etme hakkın olabilir. Bize e-posta gönder; 30 gün içinde yanıt veririz. Düello verilerini, kullanmayı seçtiğin düello ve puan durumunu sunabilmek için işleriz. Yerel veri koruma kurumuna (Türkiye'de KVKK) şikâyette de bulunabilirsin.</p>
+<h2>Değişiklikler</h2>
+<p>Uygulamanın veri uygulamaları değişirse bu sayfayı ve en üstteki tarihi güncelleriz.</p>
+<h2>İletişim</h2>
+<p>Abdulsamet Kılınçarslan — <a href="mailto:a.kilincarslan97@gmail.com">a.kilincarslan97@gmail.com</a></p>
+  </section>
+  <footer>
+    <p>Math Arena — Abdulsamet Kılınçarslan · <a href="index.html">Support / Destek</a> · <a href="privacy.html">Privacy policy / Gizlilik politikası</a></p>
+  </footer>
+</main>
+
+<script>
+  const buttons = document.querySelectorAll('.lang-switch button');
+  const sections = document.querySelectorAll('[data-lang-section]');
+  function show(lang) {
+    sections.forEach(s => { s.hidden = s.dataset.langSection !== lang; });
+    buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+    document.documentElement.lang = lang;
+    try { localStorage.setItem('matharena-support-lang', lang); } catch (e) { /* private mode */ }
+  }
+  buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.lang)));
+  let initial = null;
+  try { initial = localStorage.getItem('matharena-support-lang'); } catch (e) { /* private mode */ }
+  if (!initial) initial = (navigator.language || 'en').toLowerCase().startsWith('tr') ? 'tr' : 'en';
+  show(initial);
+</script>
+
+</body>
+</html>
